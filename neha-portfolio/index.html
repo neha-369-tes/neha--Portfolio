@@ -426,11 +426,22 @@ svg .vdash{stroke-dasharray:5 4}
 @keyframes flex-carousel-reveal{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.flex-carousel__caption,.flex-carousel__title{animation:none}.flex-carousel__reel{transition:none}}
 @media (max-width:700px){.pager .mono{min-width:7.5rem}}
+
+/* ---------- scrolling page ---------- */
+html{height:auto;scroll-behavior:smooth}
+body{overflow:auto;height:auto;
+  background:radial-gradient(circle at 1px 1px,var(--dot) 1.3px,transparent 1.7px) 0 0/26px 26px,var(--bg);background-attachment:fixed}
+.hero{padding-top:calc(env(safe-area-inset-top,0px) + 120px)}
+.sec{padding-block:clamp(4.5rem,10vw,9rem)}
+.tp.typing::after{content:"";display:inline-block;width:.07em;height:.82em;margin-left:.07em;background:var(--accent);vertical-align:-.05em;animation:blink .8s steps(1) infinite}
+.about .big.tp.typing::after{height:.9em}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tp.typing::after{animation:none}}
 </style>
 
 
 <a class="skip mono" href="#work">Skip to content</a>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Neha Sathish","email":"mailto:neha2020es@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},"alumniOf":"Hindustan Institute of Science and Technology","jobTitle":"AI & Data Science student, open to ML, AI and software internships","sameAs":["https://www.linkedin.com/in/neha-sathish-336434279","https://github.com/neha-369-tes"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Neha Sathish","email":"mailto:neha2020es@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},"alumniOf":"Hindustan Institute of Science and Technology","jobTitle":"AI & Product Intern at StudAI One; AI & Data Science student","worksFor":{"@type":"Organization","name":"StudAI One"},"sameAs":["https://www.linkedin.com/in/neha-sathish-336434279","https://github.com/neha-369-tes"]}</script>
 <div class="cur" id="cur" aria-hidden="true"><div class="cur-dot" id="cdot"></div><div class="cur-ring" id="cring"><span id="clab"></span></div></div>
 <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 <div class="menu" id="menu" aria-hidden="true">
@@ -471,18 +482,8 @@ svg .vdash{stroke-dasharray:5 4}
   </div>
 </header>
 
-<svg class="coil" aria-hidden="true" preserveAspectRatio="none"><defs><linearGradient id="wire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f6"/><stop offset=".55" stop-color="#9c9ca4"/><stop offset="1" stop-color="#55555c"/></linearGradient>
-<pattern id="ring" width="26" height="40" patternUnits="userSpaceOnUse"><ellipse cx="13" cy="26" rx="5.2" ry="4" fill="#050506" opacity=".85"/><path d="M5 8 C5 2 21 2 21 8 L21 30 C21 36 5 36 5 30 Z" fill="none" stroke="url(#wire)" stroke-width="2.6" stroke-linecap="round"/><path d="M5 12 L21 12" stroke="#000" opacity=".3" stroke-width="1"/></pattern></defs>
-<rect width="100%" height="40" fill="url(#ring)"/></svg>
-<div class="book" id="book">
-<section class="leaf" data-id="top" data-title="Cover" aria-label="Cover">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="cut a" cx="1330" cy="250" r="200"/><rect class="cut b" x="1130" y="520" width="330" height="210" rx="30" transform="rotate(-8 1295 625)"/>
-<path class="dd" pathLength="1" d="M1090 130 C1170 60 1300 70 1330 150 C1350 220 1280 270 1220 240 C1170 215 1190 160 1240 165"/>
-<path class="dd" pathLength="1" d="M200 700 V630 M165 665 H235 M177 642 L223 688 M223 642 L177 688"/>
-<path class="dd" pathLength="1" class="dd ac" d="M260 560 C420 650 520 560 560 470 M533 488 L562 463 L576 497"/>
-<path class="dd" pathLength="1" d="M140 830 q30 -28 60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/>
-<g class="dash"><circle cx="1450" cy="760" r="42"/><path d="M1450 700 V820 M1390 760 H1510"/></g></svg>
-<div class="scroll"><section class="hero" id="top">
+<main id="main">
+<section class="hero" id="top">
     <div class="wrap">
       <div class="hero-meta mono"><span>(Portfolio / 2026)</span><a class="live" href="#roles" data-go>Open to internships</a><span>Chennai, India</span></div>
       <h1 class="name" id="nameEl" aria-label="Neha Sathish" data-cursor="Play">
@@ -490,8 +491,8 @@ svg .vdash{stroke-dasharray:5 4}
         <span class="ln l2" id="l2">Sathish<b>.</b></span>
       </h1>
       <div class="hero-foot">
-        <p class="lede">I build machine learning systems, full-stack apps and AI agents, from the data to the deployed page. Final-year B.Tech student in AI &amp; Data Science, open to internships in ML, AI engineering and software roles.</p>
-        <p class="cue mono">Turn the page ↑ · play with the name</p>
+        <p class="lede">I build machine learning systems, full-stack apps and AI agents, from the data to the deployed page. Final-year B.Tech student in AI &amp; Data Science, open to internships in ML, AI engineering and software. Currently an AI &amp; Product Intern at StudAI One.</p>
+        <p class="cue mono">Scroll down ↓ · play with the name</p>
         <a class="pill" href="#work" data-go>See the work →</a>
       </div>
     </div>
@@ -501,14 +502,9 @@ svg .vdash{stroke-dasharray:5 4}
     <div class="track" id="track"></div>
   </div>
 
-  </div><div class="shade"></div></div><div class="back"><i></i></div></section>
-<section class="leaf" data-id="work" data-title="Work" aria-label="Work">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="cut a" x="1180" y="90" width="300" height="190" rx="26" transform="rotate(6 1330 185)"/><circle class="cut b" cx="170" cy="760" r="150"/>
-<path class="dd" pathLength="1" d="M70 70 V130 M70 70 H130 M1530 70 V130 M1530 70 H1470 M70 830 V770 M70 830 H130 M1530 830 V770 M1530 830 H1470"/>
-<path class="dd" pathLength="1" d="M420 790 H960 M420 774 V806 M960 774 V806 M690 790 V760"/>
-<g class="dash"><rect x="1120" y="500" width="340" height="230" rx="14"/><path d="M1120 556 H1460 M1160 610 H1330 M1160 650 H1280"/></g>
-<path class="dd" pathLength="1" class="dd ac" d="M1380 640 L1380 720 L1403 700 L1425 745 L1443 736 L1421 692 L1452 688 Z"/></svg>
-<div class="scroll"><section class="sec" id="work">
+  
+
+<section class="sec" id="work">
     <div class="wrap">
       <div class="head rv"><h2>Selected work<small>(05)</small></h2><div class="view" role="group" aria-label="Layout"><button type="button" id="vCards" aria-pressed="true">Cards</button><button type="button" id="vIndex" aria-pressed="false">Index</button></div></div>
       <div class="list">
@@ -551,13 +547,9 @@ svg .vdash{stroke-dasharray:5 4}
     </div>
   </section>
 
-  </div><div class="shade"></div></div><div class="back"><i></i></div></section>
-<section class="leaf" data-id="roles" data-title="Roles" aria-label="Roles">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="cut b" cx="1330" cy="140" r="170"/><rect class="cut a" x="80" y="640" width="320" height="190" rx="26" transform="rotate(-7 240 735)"/>
-<path class="net" d="M1050 260 L1250 200 M1050 260 L1250 340 M1050 260 L1250 480 M1050 260 L1250 620 M1050 420 L1250 200 M1050 420 L1250 340 M1050 420 L1250 480 M1050 420 L1250 620 M1050 580 L1250 200 M1050 580 L1250 340 M1050 580 L1250 480 M1050 580 L1250 620 M1250 200 L1450 300 M1250 200 L1450 540 M1250 340 L1450 300 M1250 340 L1450 540 M1250 480 L1450 300 M1250 480 L1450 540 M1250 620 L1450 300 M1250 620 L1450 540 "/>
-<g class="nodes"><circle cx="1050" cy="260" r="15"/><circle cx="1050" cy="420" r="15"/><circle cx="1050" cy="580" r="15"/><circle cx="1250" cy="200" r="15"/><circle cx="1250" cy="340" r="15"/><circle cx="1250" cy="480" r="15"/><circle cx="1250" cy="620" r="15"/><circle cx="1450" cy="300" r="15"/><circle cx="1450" cy="540" r="15"/></g>
-<path class="dd" pathLength="1" d="M120 130 q40 -50 80 0 t80 0 t80 0"/></svg>
-<div class="scroll"><section class="sec" id="roles">
+  
+
+<section class="sec" id="roles">
     <div class="wrap">
       <div class="head rv"><h2>Open to internships</h2><span class="mono">Graduating 2027</span></div>
       <p class="roles-intro rv">Internships I am ready to step into, and the work that backs each one.</p>
@@ -572,18 +564,15 @@ svg .vdash{stroke-dasharray:5 4}
     </div>
   </section>
 
-  </div><div class="shade"></div></div><div class="back"><i></i></div></section>
-<section class="leaf" data-id="about" data-title="About" aria-label="About">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="cut a" cx="230" cy="720" r="190"/><rect class="cut b" x="1180" y="110" width="290" height="180" rx="28" transform="rotate(9 1325 200)"/>
-<g class="dash"><circle cx="1320" cy="660" r="70"/><circle cx="1320" cy="660" r="125"/><circle cx="1320" cy="660" r="185"/></g>
-<path class="dd" pathLength="1" d="M1320 600 V720 M1260 660 H1380 M1277 617 L1363 703 M1363 617 L1277 703"/>
-<path class="dd" pathLength="1" class="dd ac" d="M520 110 C600 30 720 120 800 60 S960 120 1040 70"/></svg>
-<div class="scroll"><section class="sec" id="about">
+  
+
+<section class="sec" id="about">
     <div class="wrap">
       <div class="head rv"><h2>About</h2><span class="mono">(Hello)</span></div>
       <div class="about">
         <p class="big rv">I'm Neha. I like owning a problem <em>end to end</em>: understanding the data, building the model or the app, testing it, and shipping it.</p>
         <dl class="facts glass rv">
+          <div><dt class="mono">Now</dt><dd>AI &amp; Product Intern at StudAI One (StudAI Edutech), working on AI workflows, prompt design and product research. Hybrid, Dec 2026 – Jun 2027.</dd></div>
           <div><dt class="mono">Studying</dt><dd>B.Tech in AI &amp; Data Science, Hindustan Institute of Science and Technology, Chennai. 2023 – 2027, CGPA 9.35 / 10.</dd></div>
           <div><dt class="mono">Leading</dt><dd>President of the Blue Screen Programming Club, guiding a 32-member technical team. Also the college digital media editor. Hosted the Industry Institution Summit 7.0 and 8.0, with 50+ industry experts on stage.</dd></div>
           <div><dt class="mono">Looking for</dt><dd>Internships in machine learning, AI engineering and software development.</dd></div>
@@ -593,16 +582,13 @@ svg .vdash{stroke-dasharray:5 4}
     </div>
   </section>
 
-  </div><div class="shade"></div></div><div class="back"><i></i></div></section>
-<section class="leaf" data-id="experience" data-title="Experience" aria-label="Experience">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="cut b" x="1160" y="90" width="320" height="200" rx="28" transform="rotate(-6 1320 190)"/><circle class="cut a" cx="150" cy="150" r="140"/>
-<path class="dd" pathLength="1" d="M120 820 C400 700 520 870 780 750 S1100 650 1480 710"/>
-<g class="nodes"><circle cx="260" cy="772" r="13"/><circle cx="560" cy="790" r="13"/><circle cx="860" cy="720" r="13"/><circle cx="1180" cy="690" r="13"/><circle cx="1440" cy="706" r="13"/></g>
-<path class="dd" pathLength="1" class="dd ac" d="M1180 690 V610 M1160 628 L1180 604 L1200 628"/></svg>
-<div class="scroll"><section class="sec" id="experience">
+  
+
+<section class="sec" id="experience">
     <div class="wrap">
-      <div class="head rv"><h2>Experience</h2><span class="mono">(Four internships)</span></div>
+      <div class="head rv"><h2>Experience</h2><span class="mono">(Five internships, one ongoing)</span></div>
       <div class="xp glass rv">
+        <div class="row"><span class="when mono">Dec 2026 – Now</span><h3>AI &amp; Product Intern<span>StudAI One (StudAI Edutech) · Hybrid</span></h3><p>Currently supporting AI and product work across StudAI One’s products and client projects: product research, AI workflow and prompt design, feature planning, testing and documentation, with regular progress reviews alongside the team.</p></div>
         <div class="row"><span class="when mono">Sep – Nov 2025</span><h3>AI/ML Intern<span>Imitate Labs · Remote</span></h3><p>Raised pull requests, resolved issues and merged team contributions on shared GitHub codebases. Built preprocessing and feature-engineering pipelines and ran ML tests to validate and improve model accuracy.</p></div>
         <div class="row"><span class="when mono">Jun – Jul 2025</span><h3>Generative AI Intern<span>IIT Madras × Techobytes Technologies · Remote</span></h3><p>Worked on generative AI workflows, prompt engineering and enterprise AI data handling, and explored LLM-powered systems. Course project: a text-to-image generation app.</p></div>
         <div class="row"><span class="when mono">Sep – Oct 2024</span><h3>Data Science Intern<span>Prodigy InfoTech · Remote</span></h3><p>Ran exploratory data analysis, built Decision Tree models and sentiment analysis pipelines, and put results into analytics dashboards.</p></div>
@@ -621,13 +607,9 @@ svg .vdash{stroke-dasharray:5 4}
     </div>
   </section>
 
-  </div><div class="shade"></div></div><div class="back"><i></i></div></section>
-<section class="leaf" data-id="recognition" data-title="Recognition" aria-label="Recognition">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="cut a" cx="1360" cy="210" r="150"/><rect class="cut b" x="90" y="620" width="330" height="210" rx="30" transform="rotate(7 255 725)"/>
-<path class="dd" pathLength="1" d="M1468,210 L1437,225 L1460,251 L1425,253 L1436,286 L1403,275 L1401,310 L1375,287 L1360,318 L1345,287 L1319,310 L1317,275 L1284,286 L1295,253 L1260,251 L1283,225 L1252,210 L1283,195 L1260,169 L1295,167 L1284,134 L1317,145 L1319,110 L1345,133 L1360,102 L1375,133 L1401,110 L1403,145 L1436,134 L1425,167 L1460,169 L1437,195 Z"/><circle class="ring" cx="1360" cy="210" r="56"/>
-<path class="dd" pathLength="1" d="M1290 300 C1270 380 1290 450 1350 500 M1430 300 C1450 380 1430 450 1370 500"/>
-<g class="conf"><rect x="300" y="110" width="22" height="9" transform="rotate(20 311 114)"/><rect x="560" y="70" width="18" height="8" transform="rotate(-30 569 74)"/><rect x="820" y="130" width="24" height="9" transform="rotate(50 832 134)"/><rect x="1020" y="760" width="22" height="9" transform="rotate(-15 1031 764)"/><circle cx="700" cy="800" r="8"/><circle cx="200" cy="420" r="7"/></g></svg>
-<div class="scroll"><section class="sec" id="recognition">
+  
+
+<section class="sec" id="recognition">
     <div class="wrap">
       <div class="head rv"><h2>Recognition</h2><span class="mono">(Awards &amp; hosting)</span></div>
       <div class="rec">
@@ -666,14 +648,9 @@ svg .vdash{stroke-dasharray:5 4}
     </div>
   </section>
 
-  </div><div class="shade"></div></div><div class="back"><i></i></div></section>
-<section class="leaf" data-id="certifications" data-title="Certs" aria-label="Certs">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="cut b" cx="1320" cy="680" r="190"/><rect class="cut a" x="110" y="90" width="320" height="200" rx="28" transform="rotate(-8 270 190)"/>
-<g class="dash"><circle cx="1320" cy="680" r="125"/></g><circle class="ring" cx="1320" cy="680" r="150"/>
-<path class="dd" pathLength="1" class="dd ac" d="M1262 684 l44 50 l86 -102"/>
-<path class="perf" d="M0 120 H1600"/>
-<path class="dd" pathLength="1" d="M520 820 q30 -28 60 0 t60 0 t60 0 t60 0"/></svg>
-<div class="scroll"><section class="sec" id="certifications">
+  
+
+<section class="sec" id="certifications">
     <div class="wrap">
       <div class="head rv"><h2>Certifications</h2><span class="mono">(Learning, on record)</span></div>
       <div class="certs">
@@ -687,13 +664,9 @@ svg .vdash{stroke-dasharray:5 4}
     </div>
   </section>
 
-  </div><div class="shade"></div></div><div class="back"><i></i></div></section>
-<section class="leaf" data-id="contact" data-title="Contact" aria-label="Contact">
-<div class="face"><svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle class="cut a" cx="1240" cy="250" r="210"/><rect class="cut b" x="110" y="560" width="340" height="220" rx="30" transform="rotate(-6 280 670)"/>
-<path class="dd" pathLength="1" class="dd ac" d="M1120 300 L1470 150 L1340 400 L1290 320 Z M1290 320 L1470 150"/>
-<path class="perf" d="M200 760 C500 840 760 560 1060 400"/>
-<path class="dd" pathLength="1" d="M200 120 q30 -28 60 0 t60 0 t60 0 t60 0 t60 0"/></svg>
-<div class="scroll"><section class="contact" id="contact">
+  
+
+<section class="contact" id="contact">
     <div class="wrap">
       <p class="say mono rv">Open to internships</p>
       <h2 class="talk" id="talkEl" aria-label="Let's talk">Let's <span class="acc">talk</span></h2>
@@ -710,26 +683,7 @@ svg .vdash{stroke-dasharray:5 4}
       </div>
     </div>
   </section>
-</div><div class="shade"></div></div><div class="back"><i></i></div></section>
-</div>
-<div class="hands" id="hands" aria-hidden="true"><div class="hnd" id="hL"><svg class="hand" viewBox="0 0 200 360" aria-hidden="true"><g stroke="#2b1a10" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
-<path d="M50 360 L60 252 L150 252 L160 360 Z" fill="#141416"/>
-<rect x="56" y="238" width="98" height="18" rx="7" fill="#ece8e0"/>
-<path d="M68 242 C66 212 64 192 60 168 L140 168 C138 192 136 212 132 242 Z" fill="#c4875f"/>
-<path d="M54 172 C40 152 40 128 50 112 C58 100 72 99 100 99 C128 99 142 101 150 114 C160 130 160 154 146 172 Z" fill="#c98d64"/>
-<g transform="rotate(-13 72 134)"><path d="M58 132 C44 114 46 84 58 62 C66 48 82 46 88 60 C94 76 86 98 86 118 Z" fill="#d49a70"/>
-<path d="M64 62 C68 53 80 53 83 62 C79 69 68 69 64 62 Z" fill="#f2dccb" stroke-width="1.2"/></g>
-<path d="M104 112 V150 M126 112 V146 M82 120 V152" fill="none" stroke-width="1.2" opacity=".55"/>
-<path d="M70 190 C84 202 116 202 130 190" fill="none" stroke-width="1.2" opacity=".5"/></g></svg></div><div class="hnd mir" id="hR"><svg class="hand" viewBox="0 0 200 360" aria-hidden="true"><g stroke="#2b1a10" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
-<path d="M50 360 L60 252 L150 252 L160 360 Z" fill="#141416"/>
-<rect x="56" y="238" width="98" height="18" rx="7" fill="#ece8e0"/>
-<path d="M68 242 C66 212 64 192 60 168 L140 168 C138 192 136 212 132 242 Z" fill="#c4875f"/>
-<path d="M54 172 C40 152 40 128 50 112 C58 100 72 99 100 99 C128 99 142 101 150 114 C160 130 160 154 146 172 Z" fill="#c98d64"/>
-<g transform="rotate(-13 72 134)"><path d="M58 132 C44 114 46 84 58 62 C66 48 82 46 88 60 C94 76 86 98 86 118 Z" fill="#d49a70"/>
-<path d="M64 62 C68 53 80 53 83 62 C79 69 68 69 64 62 Z" fill="#f2dccb" stroke-width="1.2"/></g>
-<path d="M104 112 V150 M126 112 V146 M82 120 V152" fill="none" stroke-width="1.2" opacity=".55"/>
-<path d="M70 190 C84 202 116 202 130 190" fill="none" stroke-width="1.2" opacity=".5"/></g></svg></div></div>
-<nav class="pager glass" id="pager" aria-label="Pages"><button type="button" id="pPrev" aria-label="Previous page">↓</button><span class="mono"><b id="pNum">01</b> / 08 &nbsp;<em id="pName">Cover</em></span><button type="button" id="pNext" aria-label="Next page">↑</button></nav>
+</main>
 <div class="lb" id="lb" aria-hidden="true"><img alt="" data-cursor="Close"></div>
 <div class="peek" id="peek" aria-hidden="true"><div id="peekViz"></div><p class="mono" id="peekLabel"></p></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
@@ -1053,7 +1007,7 @@ void main() {
   function frame(now){
     var reads=[];
     fields.forEach(function(f,fi){
-      if(!f.vis||f.leaf!==curLeaf){reads[fi]=null;return}
+      if(!f.vis){reads[fi]=null;return}
       var rr=f.el.getBoundingClientRect();
       reads[fi]={top:rr.top,bottom:rr.bottom,cx:f.letters.map(function(l){var r=l.o.getBoundingClientRect();return r.left+r.width/2})};
     });
@@ -1080,108 +1034,131 @@ void main() {
   }
 
 
+
   /* ---------- state ---------- */
-  var menuOpen=false,lbOpen=false,curLeaf=null;
+  var menuOpen=false,lbOpen=false,carousel=null;
   var hasG=!!(window.gsap&&window.ScrollTrigger)&&!reduce;
   if(hasG){gsap.registerPlugin(ScrollTrigger);root.classList.add('gsap')}
-  var leaves=[].slice.call(document.querySelectorAll('.leaf'));
-  var N=leaves.length,cur=0,busy=false,target=0,lockUntil=0,entered={},carousel=null;
-  var D=2400;
-  var hands=document.getElementById('hands'),hL=document.getElementById('hL'),hR=document.getElementById('hR');
-  var pNum=document.getElementById('pNum'),pName=document.getElementById('pName'),pPrev=document.getElementById('pPrev'),pNext=document.getElementById('pNext');
-  function scrollOf(i){return leaves[i].querySelector('.scroll')}
-  function setZ(){leaves.forEach(function(l,i){l.style.zIndex=i===cur?30:(i===cur+1?20:1)})}
-  function setPager(i){
-    pNum.textContent=String(i+1).padStart(2,'0');pName.textContent=leaves[i].getAttribute('data-title');
-    pPrev.disabled=i===0;pNext.disabled=i===N-1;
-  }
-  function paint(leaf,th){
-    var r=th*Math.PI/180;
-    leaf.style.transform=th===0?'none':'perspective('+D+'px) rotateX('+th.toFixed(2)+'deg)';
-    var s=Math.sin(r);
-    leaf.style.setProperty('--sh',(Math.max(0,s)*.55).toFixed(3));
-    leaf.style.setProperty('--roll',(Math.max(0,s)*.1).toFixed(3));
-  }
-  function place(){
-    leaves.forEach(function(l,i){
-      l.classList.toggle('vis',i===cur);
-      if(i<cur)paint(l,180);else paint(l,0);
-    });
-    setZ();curLeaf=leaves[cur];setPager(cur);
-  }
-  function edge(th){var r=th*Math.PI/180,z=innerHeight*Math.sin(r),k=D/(D-z);return{y:innerHeight*Math.cos(r)*k,k:k}}
-  function placeHands(th,drop,rev){
-    var e=edge(th),W=innerWidth,sc=Math.min(e.k,1.35)*Math.min(1,Math.max(.62,W/1100));
-    [[hL,.2],[hR,.8]].forEach(function(p){
-      var x=W/2+(W*p[1]-W/2)*e.k;
-      p[0].style.transform='translate('+(x-100).toFixed(1)+'px,'+(e.y-100+drop).toFixed(1)+'px) rotate('+(rev?180:0)+'deg) scale('+sc.toFixed(3)+')';
-    });
-  }
 
-  /* ---------- page entrances (built when a page is first opened) ---------- */
-  function enter(i){
-    if(entered[i])return;entered[i]=true;
-    var leaf=leaves[i],sc=scrollOf(i);
-    if(i===5&&window.createFlexCarousel)mountCarousel();
-    if(!hasG)return;
-    var inView=function(el){var r=el.getBoundingClientRect(),lr=leaf.getBoundingClientRect();return r.top-lr.top<innerHeight*.96};
-    var base=.55,k=0;
-    /* paper doodles draw themselves */
-    var dd=leaf.querySelectorAll('.art .dd');
-    gsap.set(dd,{strokeDashoffset:1});
-    gsap.to(dd,{strokeDashoffset:0,duration:2.2,ease:'power2.inOut',stagger:.18,delay:base});
-    gsap.from(leaf.querySelectorAll('.art .cut,.art .ring,.art .nodes circle,.art .dash,.art .net,.art .conf,.art .perf'),{opacity:0,scale:.9,transformOrigin:'50% 50%',duration:1.6,ease:'power3.out',stagger:.08,delay:base});
-    function T(el,vars){
-      var visible=inView(el),d=visible?base+(k++)*.1:0;
-      vars.scrollTrigger={trigger:el,scroller:sc,start:'top 94%',once:true};
-      vars.delay=(vars.delay||0)+d;
-      return vars;
+  /* ---------- typed-in headings and tile titles ---------- */
+  var typeSel='.head h2,.role h3,.proj h3,.cert h3,.pin h3,.acard h3,.summit h3,.ed h4,.about .big';
+  function prep(el){
+    var nodes=[];
+    (function w(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){if(c.textContent.length)nodes.push({n:c,t:c.textContent})}
+      else if(c.nodeType===1)w(c);
+    })})(el);
+    if(!nodes.length)return false;
+    el._tp=nodes;
+    el.setAttribute('aria-label',el.textContent.replace(/\s+/g,' ').trim());
+    el.style.minHeight=el.offsetHeight+'px';
+    nodes.forEach(function(o){o.n.textContent=''});
+    el.classList.add('tp');
+    return true;
+  }
+  function typeRun(el,cps,delay){
+    setTimeout(function(){
+      var nodes=el._tp,ni=0,ci=0,last=0;
+      el.classList.add('typing');
+      (function step(now){
+        if(!last)last=now;
+        var add=Math.floor((now-last)/(1000/cps));
+        if(add<1){requestAnimationFrame(step);return}
+        last=now;
+        while(add>0&&ni<nodes.length){
+          var o=nodes[ni],take=Math.min(add,o.t.length-ci);
+          ci+=take;add-=take;o.n.textContent=o.t.slice(0,ci);
+          if(ci>=o.t.length){ni++;ci=0}
+        }
+        if(ni<nodes.length)requestAnimationFrame(step);
+        else setTimeout(function(){el.classList.remove('typing');el.style.minHeight=''},700);
+      })(performance.now());
+    },delay);
+  }
+  function setupTyping(){
+    if(reduce||!('IntersectionObserver' in window))return;
+    var els=[].slice.call(document.querySelectorAll(typeSel)).filter(prep);
+    var seq=0,seqT=0;
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(!en.isIntersecting)return;
+        var el=en.target;io.unobserve(el);
+        var now=performance.now();if(now-seqT>600)seq=0;seqT=now;
+        var cps=el.matches('.about .big')?75:el.matches('.head h2')?26:42;
+        typeRun(el,cps,seq*160);seq++;
+      });
+    },{threshold:.3,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }
+  /* wait for fonts so the reserved heights are right, then arm the typing */
+  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(setupTyping,setupTyping);
+
+  /* ---------- scroll entrances ---------- */
+  function enterAll(){
+    if(!hasG){
+      if('IntersectionObserver' in window){var rio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');rio.unobserve(en.target)}})},{threshold:.1});[].slice.call(document.querySelectorAll('.rv')).forEach(function(e){rio.observe(e)})}else[].slice.call(document.querySelectorAll('.rv')).forEach(function(e){e.classList.add('in')});
+      return;
     }
-    var tiles=gsap.utils.toArray('.role',leaf);
+    var tiles=gsap.utils.toArray('.role');
     if(tiles.length){
       gsap.set(tiles,{opacity:0,y:120,scale:.92,rotationX:16,transformPerspective:900,transformOrigin:'50% 100%'});
-      ScrollTrigger.batch(tiles,{scroller:sc,start:'top 94%',once:true,interval:.15,batchMax:4,
+      ScrollTrigger.batch(tiles,{start:'top 92%',once:true,interval:.15,batchMax:4,
         onEnter:function(b){
-          gsap.to(b,{opacity:1,y:0,scale:1,rotationX:0,duration:2,ease:'expo.out',stagger:.16,delay:base,overwrite:true,
+          gsap.to(b,{opacity:1,y:0,scale:1,rotationX:0,duration:2,ease:'expo.out',stagger:.16,overwrite:true,
             onComplete:function(){b.forEach(function(t){t._ready=true})}});
           b.forEach(function(t,n){
-            gsap.from(t.querySelectorAll('h3,p,.stack li'),{opacity:0,y:22,duration:1.3,ease:'power3.out',stagger:.045,delay:base+.45+n*.16});
-            gsap.from(t.querySelectorAll('.stack .ic'),{scale:0,rotate:-40,duration:1,ease:'back.out(2)',stagger:.05,delay:base+.9+n*.16});
+            gsap.from(t.querySelectorAll('p,.stack li'),{opacity:0,y:22,duration:1.3,ease:'power3.out',stagger:.045,delay:.45+n*.16});
+            gsap.from(t.querySelectorAll('.stack .ic'),{scale:0,rotate:-40,duration:1,ease:'back.out(2)',stagger:.05,delay:.9+n*.16});
           });
         }});
     }
-    gsap.utils.toArray('.rv',leaf).forEach(function(el){
+    gsap.utils.toArray('.rv').forEach(function(el){
       if(el.classList.contains('role'))return;
       var par=el.parentElement,idx=par&&/list|skills|pins|certs/.test(par.className)?[].indexOf.call(par.children,el):0;
-      var v=T(el,{y:56,opacity:0,duration:1.5,ease:'power3.out'});v.delay+=(idx%3)*.12;
-      var to={y:0,opacity:1,duration:v.duration,ease:v.ease,delay:v.delay,scrollTrigger:v.scrollTrigger,onStart:function(){el.style.transition='none'},onComplete:function(){el.style.transition='';gsap.set(el,{clearProps:'transform,opacity'})}};
-      gsap.fromTo(el,{y:56,opacity:0},to);
+      gsap.fromTo(el,{y:56,opacity:0},{y:0,opacity:1,duration:1.5,ease:'power3.out',delay:(idx%3)*.12,
+        scrollTrigger:{trigger:el,start:'top 92%',once:true},
+        onStart:function(){el.style.transition='none'},
+        onComplete:function(){el.classList.add('in');el.style.transition='';gsap.set(el,{clearProps:'transform,opacity'})}});
     });
-    gsap.utils.toArray('.head h2',leaf).forEach(function(h){
-      gsap.fromTo(h,{clipPath:'inset(0 0 105% 0)',yPercent:30},T(h,{clipPath:'inset(0 0 -5% 0)',yPercent:0,duration:1.5,ease:'expo.out',onComplete:function(){gsap.set(h,{clearProps:'clipPath,transform'})}}));
-    });
-    var rows=gsap.utils.toArray('.row',leaf);
+    var rows=gsap.utils.toArray('.row');
     if(rows.length){gsap.set(rows,{opacity:0,y:40});
-      ScrollTrigger.batch(rows,{scroller:sc,start:'top 94%',once:true,interval:.1,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:1.3,ease:'power3.out',stagger:.12,delay:base,overwrite:true})}});}
-    gsap.utils.toArray('.skills > div',leaf).forEach(function(g){
-      gsap.from(g.querySelectorAll('li'),{opacity:0,scale:.7,y:14,duration:.9,ease:'back.out(1.6)',stagger:.035,delay:base,scrollTrigger:{trigger:g,scroller:sc,start:'top 92%',once:true}});
+      ScrollTrigger.batch(rows,{start:'top 94%',once:true,interval:.1,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:1.3,ease:'power3.out',stagger:.12,overwrite:true})}});}
+    gsap.utils.toArray('.skills > div').forEach(function(g){
+      gsap.from(g.querySelectorAll('li'),{opacity:0,scale:.7,y:14,duration:.9,ease:'back.out(1.6)',stagger:.035,scrollTrigger:{trigger:g,start:'top 92%',once:true}});
     });
-    gsap.utils.toArray('.ph',leaf).forEach(function(f){
+    gsap.utils.toArray('.ph').forEach(function(f){
       var im=f.querySelector('img');
-      gsap.fromTo(f,{clipPath:'inset(10% 6% 10% 6% round 22px)',opacity:0},T(f,{clipPath:'inset(0% 0% 0% 0% round 22px)',opacity:1,duration:1.7,ease:'expo.out',onComplete:function(){gsap.set(f,{clearProps:'clipPath'})}}));
-      if(im)gsap.fromTo(im,{yPercent:-7,scale:1.16},{yPercent:7,ease:'none',scrollTrigger:{trigger:f,scroller:sc,start:'top bottom',end:'bottom top',scrub:1.2}});
+      gsap.fromTo(f,{clipPath:'inset(10% 6% 10% 6% round 22px)',opacity:0},{clipPath:'inset(0% 0% 0% 0% round 22px)',opacity:1,duration:1.7,ease:'expo.out',
+        scrollTrigger:{trigger:f,start:'top 92%',once:true},onComplete:function(){gsap.set(f,{clearProps:'clipPath'})}});
+      if(im)gsap.fromTo(im,{yPercent:-7,scale:1.16},{yPercent:7,ease:'none',scrollTrigger:{trigger:f,start:'top bottom',end:'bottom top',scrub:1.2}});
     });
-    gsap.utils.toArray('[data-count]',leaf).forEach(function(n){
+    gsap.utils.toArray('[data-count]').forEach(function(n){
       var to=+n.getAttribute('data-count'),o={v:0};
-      gsap.to(o,{v:to,duration:2.2,ease:'power2.out',scrollTrigger:{trigger:n,scroller:sc,start:'top 94%',once:true},onUpdate:function(){n.textContent=Math.round(o.v)}});
+      gsap.to(o,{v:to,duration:2.2,ease:'power2.out',scrollTrigger:{trigger:n,start:'top 94%',once:true},onUpdate:function(){n.textContent=Math.round(o.v)}});
     });
-    gsap.utils.toArray('[data-yr]',leaf).forEach(function(y){
-      gsap.from(y,{yPercent:40,opacity:0,duration:1.6,ease:'expo.out',scrollTrigger:{trigger:y,scroller:sc,start:'top 94%',once:true}});
+    gsap.utils.toArray('[data-yr]').forEach(function(y){
+      gsap.from(y,{yPercent:40,opacity:0,duration:1.6,ease:'expo.out',scrollTrigger:{trigger:y,start:'top 94%',once:true}});
     });
-    if(i===0){
-      gsap.from(leaf.querySelectorAll('.lede,.cue,.hero-foot .pill,.hero-meta > *,.marquee'),{opacity:0,y:30,duration:1.4,ease:'power3.out',stagger:.1,delay:2.2});
-    }
+    gsap.from('.lede,.cue,.hero-foot .pill,.hero-meta > *,.marquee',{opacity:0,y:30,duration:1.4,ease:'power3.out',stagger:.1,delay:2.2});
   }
+
+  /* carousel mounts when it is close to the screen */
+  (function(){
+    var el=document.getElementById('car');if(!el||!window.createFlexCarousel)return;
+    if(!('IntersectionObserver' in window)){mountCarousel();return}
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();mountCarousel()}},{rootMargin:'400px'});
+    io.observe(el);
+  })();
+
+  /* in-page links scroll smoothly */
+  [].slice.call(document.querySelectorAll('[data-go]')).forEach(function(a){
+    a.addEventListener('click',function(e){
+      var t=document.getElementById((a.getAttribute('href')||'').slice(1));if(!t)return;
+      e.preventDefault();
+      if(menu&&menu.classList.contains('open'))setMenu(false);
+      t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    });
+  });
 
   /* ---------- carousel ---------- */
   function mountCarousel(){
@@ -1224,99 +1201,6 @@ void main() {
       }},items);
   }
 
-  /* ---------- the flip ---------- */
-  function flip(dir,fast,done){
-    var from=cur,to=cur+dir;
-    if(busy||to<0||to>=N){if(done)done();return}
-    busy=true;
-    var lf=leaves[from],lt=leaves[to],moving=dir>0?lf:lt;   /* the leaf that actually turns */
-    var other=dir>0?lt:lf;
-    other.classList.add('vis');moving.classList.add('vis');
-    moving.style.zIndex=40;other.style.zIndex=20;
-    if(dir<0){paint(moving,180)}
-    enter(to);setPager(to);
-    var th0=dir>0?0:180,th1=dir>0?180:0;
-    var showHands=!fast&&!reduce;
-    function finish(){
-      cur=to;
-      leaves.forEach(function(l,i){l.classList.toggle('vis',i===cur);if(i<cur)paint(l,180);else paint(l,0)});
-      setZ();curLeaf=leaves[cur];hands.style.visibility='hidden';busy=false;lockUntil=performance.now()+900;
-      if(done)done();
-    }
-    if(reduce||!hasG){
-      /* simple, still page change */
-      finish();return;
-    }
-    var o={th:th0,drop:showHands?(dir>0?300:-300):0},dur=fast?.55:1.5;
-    var rev=dir<0;
-    if(showHands){hands.style.visibility='visible';placeHands(th0,o.drop,rev)}
-    var tl=gsap.timeline({onComplete:finish});
-    if(showHands)tl.to(o,{drop:0,duration:.45,ease:'power3.out',onUpdate:function(){placeHands(o.th,o.drop,rev)}});
-    tl.to(o,{th:th1,duration:dur,ease:'power2.inOut',onUpdate:function(){
-      paint(moving,o.th);
-      var r=o.th*Math.PI/180;other.style.setProperty('--sh',(Math.sin(r)*.5).toFixed(3));
-      if(showHands)placeHands(o.th,o.drop,rev);
-    }},showHands?'>-.05':0);
-    tl.add(function(){other.style.setProperty('--sh',0)});
-  }
-  function go(n,done){
-    n=Math.max(0,Math.min(N-1,n));target=n;
-    (function step(){
-      if(cur===n){if(done)done();return}
-      var d=n>cur?1:-1,far=Math.abs(n-cur)>1;
-      flip(d,far,step);
-    })();
-  }
-  function idFor(href){var id=(href||'').replace('#','');for(var i=0;i<N;i++)if(leaves[i].getAttribute('data-id')===id)return i;return -1}
-  window.__book={go:go,flip:flip,get cur(){return cur}};
-
-  place();
-  pPrev.addEventListener('click',function(){go(cur-1)});
-  pNext.addEventListener('click',function(){go(cur+1)});
-  [].slice.call(document.querySelectorAll('[data-go]')).forEach(function(a){
-    a.addEventListener('click',function(e){
-      var i=idFor(a.getAttribute('href'));if(i<0)return;
-      e.preventDefault();
-      if(menu.classList.contains('open'))setMenu(false);
-      go(i);
-    });
-  });
-
-  /* ---------- turning pages with wheel, touch and keys ---------- */
-  var wAcc=0,wT=0,scrolledAt=0;
-  leaves.forEach(function(l){scrollOf(leaves.indexOf(l)).addEventListener('scroll',function(){scrolledAt=performance.now()},{passive:true})});
-  addEventListener('wheel',function(e){
-    if(e.ctrlKey||menuOpen||lbOpen||e.defaultPrevented)return;
-    var now=performance.now();
-    if(busy||now<lockUntil){e.preventDefault();return}
-    var sc=scrollOf(cur),dy=e.deltaY*(e.deltaMode===1?16:1);
-    if(Math.abs(e.deltaX)>Math.abs(dy))return;
-    var atB=sc.scrollTop+sc.clientHeight>=sc.scrollHeight-2,atT=sc.scrollTop<=1;
-    if((dy>0&&atB)||(dy<0&&atT)){
-      e.preventDefault();
-      if(now-scrolledAt<220)return;
-      if(now-wT>280)wAcc=0;wT=now;wAcc+=Math.abs(dy);
-      if(wAcc>(sc.scrollHeight>sc.clientHeight+4?150:70)){wAcc=0;flip(dy>0?1:-1)}
-    }else wAcc=0;
-  },{passive:false});
-  var ty=0,tScroll=0;
-  addEventListener('touchstart',function(e){ty=e.touches[0].clientY;tScroll=scrollOf(cur).scrollTop},{passive:true});
-  addEventListener('touchend',function(e){
-    if(busy||menuOpen||lbOpen)return;
-    var dy=ty-e.changedTouches[0].clientY,sc=scrollOf(cur);
-    var atB=sc.scrollTop+sc.clientHeight>=sc.scrollHeight-2,atT=sc.scrollTop<=1;
-    if(dy>70&&atB&&Math.abs(sc.scrollTop-tScroll)<4)flip(1);
-    else if(dy<-70&&atT&&Math.abs(sc.scrollTop-tScroll)<4)flip(-1);
-  },{passive:true});
-  addEventListener('keydown',function(e){
-    if(menuOpen||lbOpen)return;
-    var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||(t.closest&&t.closest('.flex-carousel'))))return;
-    if(e.key==='PageDown'||e.key==='ArrowRight'){e.preventDefault();go(cur+1)}
-    else if(e.key==='PageUp'||e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}
-    else if(e.key==='Home'){e.preventDefault();go(0)}
-    else if(e.key==='End'){e.preventDefault();go(N-1)}
-  });
-
   /* ---------- magnetic buttons and tilting role tiles ---------- */
   function tilt(c,rx,ry){
     if(hasG)gsap.to(c,{rotationX:rx,rotationY:ry,transformPerspective:900,duration:.9,ease:'power3.out',overwrite:'auto'});
@@ -1358,9 +1242,10 @@ void main() {
   lb.addEventListener('click',closeLb);
   addEventListener('keydown',function(e){if(e.key==='Escape'&&lbOpen)closeLb()});
 
-  /* ---------- main loop and first page ---------- */
+
+  /* ---------- main loop ---------- */
   (function loop(now){frame(now);requestAnimationFrame(loop)})(performance.now());
-  setTimeout(function(){enter(0)},0);
+  enterAll();
   /* toast */
   var toastEl=document.getElementById('toast'),tt=0;
   function toast(msg){toastEl.textContent=msg;toastEl.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove('on')},2200)}
@@ -1380,7 +1265,7 @@ void main() {
     menu.classList.toggle('open',open);barEl.classList.toggle('menu-open',open);
     menu.setAttribute('aria-hidden',String(!open));mbtn.setAttribute('aria-expanded',String(open));
     mbtn.textContent=open?'Close':'Menu';
-    menuOpen=open;
+    menuOpen=open;document.body.style.overflow=open?'hidden':'';
   }
   mbtn.addEventListener('click',function(){setMenu(!menu.classList.contains('open'))});
   [].slice.call(menu.querySelectorAll('a')).forEach(function(a){a.addEventListener('click',function(){setMenu(false)})});
